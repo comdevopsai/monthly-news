@@ -28,115 +28,19 @@ pre { overflow: auto; }
 @media print { :root { --paper: white; } main { width: 100%; padding: 0; } h1 { font-size: 32pt; } figure,tr { break-inside: avoid; } h2,h3 { break-after: avoid; } .table-wrap { overflow: visible; } }
 </style></head>
 <body><main><header><div class="masthead"><a href="https://comdevopsai.github.io/monthly-news/">Common DevOps Monthly</a>
-<span>November 2026</span></div><h1>November 2026 — Tech News Newsletter</h1><p class="deck">Frontier labs shipped five new models in November, with Anthropic leading the Terminal-Bench-Science 0.1 jump.</p></header>
+<span>November 2026</span></div><h1>November 2026 — Tech News Newsletter</h1><p class="deck">Frontier labs shipped six new models in November, and Anthropic led the Terminal-Bench-Science 0.1 jump.</p></header>
 <article><p>
 Common DevOps Monthly Newsletter · December 2, 2026</p>
 <p>
-November 2026 was defined by frontier model releases. Five new models shipped from three labs in eight days, and Anthropic posted the largest single-month gain on Terminal-Bench-Science 0.1.</p>
-<figure><img src="assets/2026-11-news/cover-nov-2026-ce1d4871fbda.webp" alt="Cover: November 2026 tech news — frontier models, Terminal-Bench gains, CISA KEV" width="1600" height="900"><figcaption>Common DevOps Monthly — November 2026 Tech News cover art.</figcaption></figure><blockquote>
+November 2026 belonged to frontier AI. Six models shipped from three labs between November 9 and 18, and Anthropic posted the largest single-month gain on Terminal-Bench-Science 0.1.</p>
+<figure><img src="assets/2026-11-news/cover-nov-2026-ce1d4871fbda.webp" alt="Cover: November 2026 tech news — frontier models, Terminal-Bench gains, CISA KEV" width="1600" height="900"><figcaption>Common DevOps Monthly — November 2026 Tech News cover art.</figcaption></figure><p>
+Anthropic's Claude Fable 5.2 (Nov 9) rose 34.6 points to 74.6%, priced at $8/$40 per million tokens. OpenAI's GPT-6.2 Astra (Nov 17) hit 77.1%, up 9.0 points. Google's Gemini 4 Neon (Nov 18) scored 70.5%, up from 57.6%. Also shipping: Gemini 4 Carbon (Nov 10), Gemini 4 Hydrogen (Nov 12), and GPT-6.2 Sol (Nov 17).</p>
+<figure><img src="assets/2026-11-news/tb-gains-v1-a10fc81ef825.webp" alt="Terminal-Bench-Science 0.1 monthly point gains by provider" width="1200" height="600"><figcaption>Anthropic led with +34.6 points, ahead of Google +12.9 and OpenAI +9.0.</figcaption></figure><p>
+Nginx CVE-2026-42945 (9.8/10) was actively exploited; CISA's KEV catalog passed 1,810 entries.</p>
 <p>
-Key trend: Frontier labs released Claude Fable 5.2, Gemini 4 Carbon, GPT-6.2 Astra and Sol, and Gemini 4 Neon in November. Anthropic's Fable 5.2 rose 34.6 points over Fable 5.1 on Terminal-Bench-Science 0.1, the largest jump of any provider.</p>
-</blockquote>
+Two pricing camps held: commodity intelligence (OpenAI Luna $0.20, Alibaba Qwen3.8-Flash $0.15 per million input tokens) versus premium reasoning (Anthropic Sonnet 5, DeepSeek V4 Pro at 14x with peak/off-peak billing).</p>
 <h2>
-Frontier AI Releases — November 2026</h2>
-<p>
-Claude Fable 5.2 shipped on November 9. Anthropic released Fable 5.2 and Claude Mythos 5.2 as two configurations of a single model, priced at $8 per million input tokens and $40 per million output tokens — down from $10 and $50 for Fable 5.1. Output speed improved up to 30%. Source: https://www.anthropic.com/system-cards</p>
-<blockquote>
-<p>
-&quot;I had Claude Fable 5.2 run a 10–12 hour security audit. It sent out about 170 reviewer agents and came back with a write-up, fix pull requests, and a policy proposal.&quot; — Andrew Mager, staff engineer of agentic systems at Uber (quoted by Anthropic). Source: https://www.anthropic.com/system-cards</p>
-</blockquote>
-<p>
-Gemini 4 Carbon followed on November 10. Google DeepMind built Carbon for long-horizon agentic workflows across engineering, cybersecurity, and scientific reasoning. Source: https://deepmind.google/models/model-cards/gemini-4-carbon/</p>
-<p>
-Gemini 4 Hydrogen arrived November 12, emphasizing speed and efficiency for everyday coding and agentic work. Source: https://deepmind.google/models/model-cards/gemini-4-hydrogen/</p>
-<p>
-GPT-6.2 Astra and GPT-6.2 Sol launched November 17. OpenAI positioned Astra for hard professional work and Sol for everyday tasks. Astra scores 77.1% on Terminal-Bench-Science 0.1, up 9.0 points from GPT-6 Astra at 68.1%. Source: https://deploymentsafety.openai.com/gpt-6-2-astra-sol</p>
-<p>
-Gemini 4 Neon shipped November 18 between Carbon and Hydrogen, scoring 70.5% on Terminal-Bench-Science 0.1 using Google's mini-swe-agent vision harness. Source: https://deepmind.google/models/model-cards/gemini-4-neon/</p>
-<h2>
-Terminal-Bench-Science 0.1 — Monthly Gains</h2>
-<figure><img src="assets/2026-11-news/tb-gains-v1-a10fc81ef825.webp" alt="Terminal-Bench-Science 0.1 monthly point gains by provider" width="1200" height="600"><figcaption>Anthropic led with +34.6 points, ahead of Google +12.9 and OpenAI +9.0.</figcaption></figure><div class="table-wrap" role="region" aria-label="Scrollable table" tabindex="0"><table>
-<thead>
-<tr>
-<th>
-Provider</th>
-<th>
-Previous model</th>
-<th>
-Score</th>
-<th>
-Latest model</th>
-<th>
-Score</th>
-<th>
-Point gain</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>
-Anthropic</td>
-<td>
-Claude Fable 5.1</td>
-<td>
-40.0%</td>
-<td>
-Claude Fable 5.2</td>
-<td>
-74.6%</td>
-<td>
-+34.6</td>
-</tr>
-<tr>
-<td>
-OpenAI</td>
-<td>
-GPT-6 Astra</td>
-<td>
-68.1%</td>
-<td>
-GPT-6.2 Astra</td>
-<td>
-77.1%</td>
-<td>
-+9.0</td>
-</tr>
-<tr>
-<td>
-Google</td>
-<td>
-Gemini 4 Argon</td>
-<td>
-57.6%</td>
-<td>
-Gemini 4 Neon</td>
-<td>
-70.5%</td>
-<td>
-+12.9</td>
-</tr>
-</tbody>
-</table>
-</div><p>
-Anthropic led with +34.6 points on Terminal-Bench-Science 0.1, ahead of Google at +12.9 and OpenAI at +9.0.</p>
-<h2>
-Security &amp; Infrastructure</h2>
-<p>
-Nginx CVE-2026-42945 was active in November. The critical RCE rates 9.8 out of 10, and CISA's Known Exploited Vulnerabilities catalog lists it as in-the-wild exploitation. Self-hosted Nginx operators should run 1.27.1 or later, review diffpatch logs, and rotate exposed secrets. Source: https://www.cisa.gov/known-exploited-vulnerabilities-catalog</p>
-<h2>
-Price Watch — Split Holds</h2>
-<p>
-Two pricing camps held steady in November:</p>
-<ul>
-<li>
-Commodity intelligence: OpenAI Luna at $0.20 per million input tokens; Alibaba Qwen3.8-Flash at $0.15 per million input tokens.</li>
-<li>
-Premium reasoning: Anthropic Sonnet 5 and DeepSeek V4 Pro at 14 times V4-Flash with peak/off-peak billing.</li>
-</ul>
-<p>
-No provider announced November price changes beyond the Fable 5.2 reduction.</p>
-<h2>
-Sources &amp; References</h2>
+Sources</h2>
 <ul>
 <li>
 Anthropic system cards: https://www.anthropic.com/system-cards</li>
@@ -146,6 +50,8 @@ Google DeepMind model cards: https://deepmind.google/models/model-cards/gemini-4
 OpenAI Deployment Safety Hub: https://deploymentsafety.openai.com/gpt-6-2-astra-sol</li>
 <li>
 CISA KEV catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog</li>
+<li>
+Terminal-Bench leaderboard: https://benchlm.ai/benchmarks/terminal-bench</li>
 </ul>
 <hr />
 <p>
