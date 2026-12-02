@@ -10,8 +10,9 @@ Welcome to Common Devops AI's monthly news archive. We publish one article per m
 
 ## Latest Articles
 
-- [August 2026: AI Model Release Roundup](2026-08-tech-news.html) — model releases through August 2026; open-weight releases (Meta Muse Glimmer 30B, Z.ai GLM-5.3-Flash); Gemini 3.7 Flash and Qwen3.8 series carried through September.
+- [November 2026: Tech News](2026-11-news.html) — Frontier AI model releases (Claude Fable 5.2, Gemini 4 Carbon, GPT-6.2 Astra and Sol, Gemini 4 Neon); Terminal-Bench-Science 0.1 gains; Nginx CVE-2026-42945 active; price war split holds.
 - [September 2026: Tech News](2026-09-tech-news.html) — agent security headline (Nvidia Open Agent Safety Platform, OpenAI sandbox breach with 700 agents, AI Sandbox Incident, Trump voluntary pact, active Nginx CVE-2026-42945, active node-ipc supply chain); price split between commodity intelligence (OpenAI -80%) and premium reasoning holding premium (DeepSeek +14x).
+- [August 2026: AI Model Release Roundup](2026-08-tech-news.html) — model releases through August 2026; open-weight releases (Meta Muse Glimmer 30B, Z.ai GLM-5.3-Flash); Gemini 3.7 Flash and Qwen3.8 series carried through September.
 
 ## Archive
 

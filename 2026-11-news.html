@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>November 2026 — Tech News Newsletter</title>
+<style>
+:root {
+    --navy: #102A43; --blue: #2F6FED; --light: #EEF4FB; --pale: #F7F9FC;
+    --mid: #486581; --dark: #1F2933; --gray: #627D98; --amber: #9A6700;
+    --warning-bg: #FFF7E6; --white: #FFFFFF;
+}
+* { box-sizing: border-box; }
+html { background: #F7F9FC; }
+body {
+    font-family: Aptos, -apple-system, "Segoe UI", Roboto, sans-serif;
+    font-size: 11.0pt;
+    line-height: 1.31;
+    color: var(--dark);
+    max-width: 7.0600000000000005in;
+    margin: 0 auto;
+    padding: 0.65in 1in 3rem;
+    background: var(--white);
+}
+h1, h2, h3, h4 {
+    font-family: Aptos Display, sans-serif;
+    color: var(--navy);
+    line-height: 1.25;
+    margin: 1.6em 0 0.5em;
+}
+h1 { font-size: 21pt; border-bottom: 2px solid var(--light); padding-bottom: .3em; }
+h2 { font-size: 15.5pt; color: var(--blue); }
+h3 { font-size: 12.5pt; color: var(--mid); }
+p { margin: .5em 0; }
+code {
+    font-family: Aptos Mono, "SF Mono", Consolas, monospace;
+    font-size: .92em;
+    background: var(--light);
+    padding: .1em .35em;
+    border-radius: 3px;
+}
+a { color: var(--blue); }
+img { max-width: 100%; height: auto; display: block; margin: 1.2em auto .3em; }
+figure { margin: 1.4em 0; text-align: center; }
+figcaption {
+    font-size: 9pt;
+    font-style: italic;
+    color: var(--gray);
+    margin-top: .4em;
+}
+blockquote { margin: 1em 0; }
+.callout {
+    border-left: 4px solid var(--navy);
+    background: var(--light);
+    padding: .8em 1.1em;
+    margin: 1.1em 0;
+    border-radius: 0 4px 4px 0;
+}
+.callout-warning {
+    border-left-color: var(--amber);
+    background: var(--warning-bg);
+}
+.callout-label {
+    display: inline-block;
+    font-weight: 700;
+    font-size: .8em;
+    letter-spacing: .06em;
+    color: var(--navy);
+    margin-right: .6em;
+}
+.callout-warning .callout-label { color: var(--amber); }
+table {
+    border-collapse: collapse;
+    margin: 1.2em auto;
+    width: 100%;
+    font-size: .95em;
+}
+th {
+    background: var(--navy);
+    color: var(--white);
+    text-align: left;
+    padding: .5em .8em;
+}
+td {
+    padding: .45em .8em;
+    border-bottom: 1px solid var(--light);
+}
+tr:nth-child(even) td { background: var(--pale); }
+.cover-kicker {
+    font-weight: 700;
+    font-size: .8em;
+    letter-spacing: .12em;
+    color: var(--blue);
+    text-transform: uppercase;
+    margin-top: 2.2em;
+}
+.cover-title {
+    font-size: 26pt;
+    font-weight: 700;
+    color: var(--navy);
+    margin: .2em 0 .3em;
+    line-height: 1.15;
+}
+.cover-subtitle {
+    font-size: 12.5pt;
+    color: var(--mid);
+    margin: 0 0 1em;
+}
+.cover-band {
+    background: var(--navy);
+    color: var(--white);
+    display: inline-block;
+    padding: .45em 1em;
+    font-size: 9pt;
+    font-weight: 700;
+    letter-spacing: .04em;
+}
+.rule { border: 0; border-top: 1px solid var(--light); margin: 2em 0; }
+footer.meta {
+    margin-top: 3em;
+    padding-top: .8em;
+    border-top: 1px solid var(--light);
+    color: var(--gray);
+    font-size: .8em;
+    display: flex;
+    justify-content: space-between;
+}
+@media print {
+    html { background: var(--white); }
+    body { max-width: none; margin: 0; padding: 0.65in 0.72in; }
+    a { text-decoration: none; color: inherit; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  /* animation transitions only when user permits */
+}
+
+.model-card { overflow: hidden; display: flow-root; }
+.highlight { border-radius: 8px; }
+</style>
+</head>
+<body>
+<p class="cover-kicker">SECURITY RESEARCH</p>
+<h1 class="cover-title" style="border:0;margin-top:.2em">November 2026 — Tech News Newsletter</h1>
+<p class="cover-subtitle">Frontier labs shipped five new models in November, with Anthropic leading the Terminal-Bench-Science 0.1 jump.</p>
+<p class="cover-band">Common DevOps  |  2026-12-02</p>
+<h1>Tech News — November 2026</h1>
+<p>Common DevOps Monthly Newsletter · December 2, 2026</p>
+<p>November 2026 was defined by frontier model releases. Five new models shipped from three labs, and Anthropic posted the largest single-month gain on Terminal-Bench-Science 0.1.</p>
+<blockquote class="callout"><span class="callout-label">QUOTE</span>Key trend: Frontier labs released Claude Fable 5.2, Gemini 4 Carbon, GPT-6.2 Astra and Sol, and Gemini 4 Neon in November. Anthropic's Fable 5.2 rose 34.6 points over Fable 5.1 on Terminal-Bench-Science 0.1, the largest jump of any provider.</blockquote>
+<h2>Frontier AI Releases — November 2026</h2>
+<p>Claude Fable 5.2: Nov 9, 2026. Anthropic released Claude Fable 5.2 and Claude Mythos 5.2 as two configurations of a single model. Fable 5.2 lists at $8 / 1M input tokens and $40 / 1M output tokens, down from $10 and $50 for Fable 5.1. Output speed improved up to 30%. Source: https://www.anthropic.com/system-cards</p>
+<p>Gemini 4 Carbon: Nov 10, 2026. Google DeepMind released Gemini 4 Carbon for long-horizon agentic workflows across engineering, cybersecurity, and scientific reasoning. Source: https://deepmind.google/models/model-cards/gemini-4-carbon/</p>
+<p>GPT-6.2 Astra and GPT-6.2 Sol: Nov 17, 2026. OpenAI released GPT-6.2 Astra for hard professional work and GPT-6.2 Sol for everyday tasks. Astra scores 77.1% on Terminal-Bench-Science 0.1, up 9.0 points from GPT-6 Astra at 68.1%. Source: https://deploymentsafety.openai.com/gpt-6-2-astra-sol</p>
+<p>Gemini 4 Neon: Nov 18, 2026. Google DeepMind released Gemini 4 Neon between Carbon and Hydrogen. Neon scores 70.5% on Terminal-Bench-Science 0.1 using Google's mini-swe-agent vision harness. Source: https://deepmind.google/models/model-cards/gemini-4-neon/</p>
+<h2>Terminal-Bench-Science 0.1 — Monthly Gains</h2>
+<table><thead><tr><th>Provider</th><th>Previous Model</th><th>Score</th><th>Latest Model</th><th>Score</th><th>Point Gain</th></tr></thead><tbody><tr><td>Anthropic</td><td>Claude Fable 5.1</td><td>40.0%</td><td>Claude Fable 5.2</td><td>74.6%</td><td>+34.6</td></tr><tr><td>OpenAI</td><td>GPT-6 Astra</td><td>68.1%</td><td>GPT-6.2 Astra</td><td>77.1%</td><td>+9.0</td></tr><tr><td>Google</td><td>Gemini 4 Argon</td><td>57.6%</td><td>Gemini 4 Neon</td><td>70.5%</td><td>+12.9</td></tr></tbody></table>
+<h2>Security &amp; Infrastructure</h2>
+<p>Nginx CVE-2026-42945: active in November. Critical RCE at 9.8/10. CISA KEV lists it as in-the-wild exploitation. Self-hosted Nginx operators should run 1.27.1+, review diffpatch logs, and rotate exposed secrets. Source: https://www.cisa.gov/known-exploited-vulnerabilities-catalog</p>
+<h2>Price War — Split Holds</h2>
+<p>Two camps remained distinct in November:</p>
+<ul><li>Commodity intelligence racing toward zero: OpenAI Luna at $0.20 / 1M input tokens; Alibaba Qwen3.8-Flash at $0.15 / 1M input.</li><li>Premium reasoning holding premium: Anthropic Sonnet 5, DeepSeek V4 Pro at 14x V4-Flash with peak/off-peak billing.</li></ul>
+<p>No provider announced November price changes beyond the Fable 5.2 reduction.</p>
+<h2>Sources &amp; References</h2>
+<ul><li>Anthropic system cards: https://www.anthropic.com/system-cards</li><li>Google DeepMind model cards: https://deepmind.google/models/model-cards/gemini-4-carbon/ and https://deepmind.google/models/model-cards/gemini-4-neon/</li><li>OpenAI Deployment Safety Hub: https://deploymentsafety.openai.com/gpt-6-2-astra-sol</li><li>CISA KEV catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog</li></ul>
+<hr class="rule">
+<p><em>Published: December 2, 2026 · Common DevOps AI Research Team</em> <em>Tags: #AI #Cybersecurity #DevSecOps #LLM #TechNews</em></p>
+<footer class="meta"><span>COMMON DEVOPS  |  SECURITY RESEARCH</span><span>November 2026 Tech News</span></footer>
+</body>
+</html>
