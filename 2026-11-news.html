@@ -1,44 +1,87 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>November 2026 — Tech News Newsletter | Common DevOps</title><style>:root { color-scheme: light; --paper: #faf8f3; --ink: #182c36; --muted: #495d64; --accent: #9d3b25; --rule: #c6ccc6; }
+<title>November 2026 — Tech News Newsletter | Common DevOps</title><style>:root { color-scheme: light; --paper: #faf8f3; --ink: #182c36; --muted: #5b6b72; --accent: #9d3b25; --rule: #c6ccc6; --border: #d8dcd6; }
 * { box-sizing: border-box; }
-body { margin: 0; background: var(--paper); color: var(--ink); font: 1.125rem/1.65 system-ui,sans-serif; overflow-wrap: anywhere; }
-main { width: min(100% - 2rem, 62rem); margin: auto; padding: clamp(1rem, 4vw, 3.8rem) 0 5rem; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 1.0625rem/1.7 ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; overflow-wrap: anywhere; }
+main { width: min(100% - 2rem, 68rem); margin: auto; padding: clamp(1rem, 4vw, 3.8rem) 0 6rem; }
 header { border-top: .32rem solid var(--ink); border-bottom: 1px solid var(--rule); padding-bottom: clamp(1rem, 3vw, 2.1rem); }
-.masthead { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .4rem 1rem; padding: .65rem 0; border-bottom: 1px solid var(--rule); color: var(--muted); font-size: .88rem; font-weight: 650; }
-.masthead a { color: var(--ink); }
-h1,h2 { font-family: Georgia,serif; font-weight: 500; text-wrap: balance; }
-h1 { margin: clamp(1.7rem, 4vw, 3.4rem) 0 .65rem; max-width: 22ch; font-size: clamp(2.5rem, 6.2vw, 5.25rem); letter-spacing: -.045em; line-height: 1.04; }
-.deck { max-width: 57ch; margin: .8rem 0 0; color: var(--muted); font-size: clamp(1.12rem, 2vw, 1.45rem); line-height: 1.45; }
-article { max-width: 45rem; margin: 2rem auto 0; }
-h2 { border-top: 1px solid var(--rule); margin: 2.25rem 0 .6rem; padding-top: 1rem; font-size: clamp(1.7rem, 3.6vw, 2.35rem); line-height: 1.15; }
-h3 { font-size: 1.16rem; margin: 1.5rem 0 .25rem; }
-p { margin: .6rem 0 1rem; }
-a { color: var(--accent); text-underline-offset: .18em; }
-a:focus-visible, .table-wrap:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
-figure { margin: 2rem 0; }
-img { display: block; max-width: 100%; height: auto; margin-inline: auto; }
-figcaption { margin-top: .6rem; font-size: .91rem; color: var(--muted); line-height: 1.45; }
-.table-wrap { overflow-x: auto; margin: 1rem 0; }
-table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; font-size: .95rem; }
-td,th { padding: .5rem .65rem; text-align: left; border-bottom: 1px solid var(--rule); }
-th { color: var(--ink); background: #e7ece7; }
-blockquote { border-left: 3px solid var(--accent); margin: 1.3rem 0; padding-left: 1rem; }
-pre { overflow: auto; }
+.masthead { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .4rem 1rem; padding: .65rem 0; border-bottom: 1px solid var(--rule); color: var(--muted); font-size: .85rem; font-weight: 600; letter-spacing: .02em; }
+.masthead a { color: var(--ink); text-decoration: none; }
+.masthead a:hover, .masthead a:focus-underline { text-decoration: underline; }
+h1,h2,h3 { font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-weight: 600; text-wrap: balance; letter-spacing: -.01em; }
+h1 { margin: clamp(1.7rem, 4vw, 3.4rem) 0 .65rem; max-width: 22ch; font-size: clamp(2.25rem, 6vw, 4.5rem); letter-spacing: -.03em; line-height: 1.05; }
+.deck { max-width: 60ch; margin: .8rem 0 0; color: var(--muted); font-size: clamp(1.1rem, 2vw, 1.4rem); line-height: 1.5; }
+article { max-width: 42rem; margin: 2rem auto 0; }
+h2 { border-top: 1px solid var(--rule); margin: 2.5rem 0 .75rem; padding-top: 1rem; font-size: clamp(1.5rem, 3.2vw, 2rem); line-height: 1.2; }
+h3 { font-size: 1.1rem; margin: 1.75rem 0 .4rem; color: var(--muted); font-weight: 500; }
+p { margin: .55rem 0 1.1rem; }
+a { color: var(--accent); text-decoration: underline; text-underline-offset: .2em; text-decoration-thickness: .06em; text-underline-position: under; }
+a:hover, a:focus { text-decoration-thickness: .12em; }
+a:focus-visible, .table-wrap:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; border-radius: 2px; }
+figure { margin: 2.25rem 0; }
+img { display: block; max-width: 100%; height: auto; margin-inline: auto; border-radius: 4px; }
+figcaption { margin-top: .5rem; font-size: .875rem; color: var(--muted); line-height: 1.5; }
+.table-wrap { overflow-x: auto; margin: 1.25rem 0; border: 1px solid var(--border); border-radius: 6px; }
+table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; font-size: .9rem; }
+thead th { color: var(--ink); background: #f2f4f1; border-bottom: 2px solid var(--rule); padding: .6rem .65rem; text-align: left; font-size: .85rem; letter-spacing: .02em; text-transform: uppercase; }
+tbody tr { border-bottom: 1px solid var(--border); }
+tbody tr:last-child { border-bottom: none; }
+tbody tr:nth-child(even) { background: #fbfcfb; }
+td,th { padding: .55rem .65rem; text-align: left; }
+blockquote { border-left: 3px solid var(--border); margin: 1.5rem 0; padding-left: 1rem; color: var(--muted); font-style: italic; }
+pre { overflow: auto; background: #f2f4f1; padding: 1rem; border-radius: 4px; font-size: .9rem; }
+@media (max-width: 48rem) {
+  article { max-width: 100%; margin: 1.5rem auto 0; padding: 0 1rem; }
+  h1 { max-width: 100%; }
+  figure { margin: 1.75rem 0; }
+  .table-wrap { margin: 1rem -1rem; border-radius: 0; border-left: none; border-right: none; }
+}
+@media (prefers-color-scheme: dark) {
+  :root { --paper: #12181c; --ink: #e8edec; --muted: #9fb0b6; --rule: #2c363c; --border: #3d484e; }
+  body { background: var(--paper); color: var(--ink); }
+  header { border-bottom-color: var(--rule); }
+  .masthead { border-bottom-color: var(--rule); }
+  tbody tr:nth-child(even) { background: #1c242a; }
+  thead th { background: #1c242a; }
+  blockquote { border-left-color: var(--border); }
+  pre { background: #1c242a; }
+}
 @media print { :root { --paper: white; } main { width: 100%; padding: 0; } h1 { font-size: 32pt; } figure,tr { break-inside: avoid; } h2,h3 { break-after: avoid; } .table-wrap { overflow: visible; } }
 </style></head>
 <body><main><header><div class="masthead"><a href="https://comdevopsai.github.io/monthly-news/">Common DevOps Monthly</a>
-<span>November 2026</span></div><h1>November 2026 — Tech News Newsletter</h1><p class="deck">Frontier labs shipped six new models in November, and Anthropic led the Terminal-Bench-Science 0.1 jump.</p></header>
+<span>November 2026</span></div><h1>November 2026 — Tech News Newsletter</h1><p class="deck">Six frontier AI models shipped in November; Anthropic led Terminal-Bench-Science gains.</p></header>
 <article><p>
 Common DevOps Monthly Newsletter · December 2, 2026</p>
+<figure><img src="assets/2026-11-news/cover-nov-2026-ce1d4871fbda.webp" alt="Cover: November 2026 tech news — frontier models, Terminal-Bench gains, CISA KEV" width="1600" height="900"><figcaption>Common DevOps Monthly — November 2026 Tech News cover art.</figcaption></figure><h2>
+The month in one line</h2>
 <p>
-November 2026 belonged to frontier AI. Six models shipped from three labs between November 9 and 18, and Anthropic posted the largest single-month gain on Terminal-Bench-Science 0.1.</p>
-<figure><img src="assets/2026-11-news/cover-nov-2026-ce1d4871fbda.webp" alt="Cover: November 2026 tech news — frontier models, Terminal-Bench gains, CISA KEV" width="1600" height="900"><figcaption>Common DevOps Monthly — November 2026 Tech News cover art.</figcaption></figure><p>
-Anthropic's Claude Fable 5.2 (Nov 9) rose 34.6 points to 74.6%, priced at $8/$40 per million tokens. OpenAI's GPT-6.2 Astra (Nov 17) hit 77.1%, up 9.0 points. Google's Gemini 4 Neon (Nov 18) scored 70.5%, up from 57.6%. Also shipping: Gemini 4 Carbon (Nov 10), Gemini 4 Hydrogen (Nov 12), and GPT-6.2 Sol (Nov 17).</p>
-<figure><img src="assets/2026-11-news/tb-gains-v1-a10fc81ef825.webp" alt="Terminal-Bench-Science 0.1 monthly point gains by provider" width="1200" height="600"><figcaption>Anthropic led with +34.6 points, ahead of Google +12.9 and OpenAI +9.0.</figcaption></figure><p>
-Nginx CVE-2026-42945 (9.8/10) was actively exploited; CISA's KEV catalog passed 1,810 entries.</p>
+Six models from three labs. One clear leader: Anthropic's Claude Fable 5.2, up 34.6 points on Terminal-Bench-Science 0.1.</p>
+<h2>
+Model releases</h2>
 <p>
-Two pricing camps held: commodity intelligence (OpenAI Luna $0.20, Alibaba Qwen3.8-Flash $0.15 per million input tokens) versus premium reasoning (Anthropic Sonnet 5, DeepSeek V4 Pro at 14x with peak/off-peak billing).</p>
+<strong>Claude Fable 5.2</strong> — Nov 9. Rose 34.6 points to 74.6%. Priced at $8/$40 per million tokens, down from $10/$50. Output speed up to 30% faster.</p>
+<p>
+<strong>GPT-6.2 Astra</strong> — Nov 17. Hit 77.1%, up 9.0 points from 68.1%. Built for hard professional work.</p>
+<p>
+<strong>Gemini 4 Neon</strong> — Nov 18. Scored 70.5%, up from 57.6%. Sits between Carbon and Hydrogen.</p>
+<p>
+Also shipped: Gemini 4 Carbon (Nov 10), Gemini 4 Hydrogen (Nov 12), GPT-6.2 Sol (Nov 17).</p>
+<figure><img src="assets/2026-11-news/tb-gains-v1-a10fc81ef825.webp" alt="Terminal-Bench-Science 0.1 monthly point gains by provider" width="1200" height="600"><figcaption>Anthropic led with +34.6 points, ahead of Google +12.9 and OpenAI +9.0.</figcaption></figure><h2>
+Security</h2>
+<p>
+Nginx CVE-2026-42945 (9.8/10) was actively exploited in November. CISA's Known Exploited Vulnerabilities catalog passed 1,810 entries. Self-hosted Nginx operators should run 1.27.1 or later and rotate exposed secrets.</p>
+<h2>
+Pricing</h2>
+<p>
+Two camps held steady:</p>
+<ul>
+<li>
+Commodity intelligence: OpenAI Luna $0.20 per million input tokens; Alibaba Qwen3.8-Flash $0.15 per million input tokens.</li>
+<li>
+Premium reasoning: Anthropic Sonnet 5 and DeepSeek V4 Pro at 14x V4-Flash with peak/off-peak billing.</li>
+</ul>
+<p>
+No provider announced November price changes beyond the Fable 5.2 reduction.</p>
 <h2>
 Sources</h2>
 <ul>
