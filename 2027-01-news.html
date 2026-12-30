@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>January 2027 — Five Frontier Labs Ship in December | Common DevOps</title><style>:root { color-scheme: light; --paper: #faf8f3; --ink: #182c36; --muted: #495d64; --accent: #9d3b25; --rule: #c6ccc6; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 1.125rem/1.65 system-ui,sans-serif; overflow-wrap: anywhere; }
+main { width: min(100% - 2rem, 62rem); margin: auto; padding: clamp(1rem, 4vw, 3.8rem) 0 5rem; }
+header { border-top: .32rem solid var(--ink); border-bottom: 1px solid var(--rule); padding-bottom: clamp(1rem, 3vw, 2.1rem); }
+.masthead { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .4rem 1rem; padding: .65rem 0; border-bottom: 1px solid var(--rule); color: var(--muted); font-size: .88rem; font-weight: 650; }
+.masthead a { color: var(--ink); }
+h1,h2 { font-family: Georgia,serif; font-weight: 500; text-wrap: balance; }
+h1 { margin: clamp(1.7rem, 4vw, 3.4rem) 0 .65rem; max-width: 22ch; font-size: clamp(2.5rem, 6.2vw, 5.25rem); letter-spacing: -.045em; line-height: 1.04; }
+.deck { max-width: 57ch; margin: .8rem 0 0; color: var(--muted); font-size: clamp(1.12rem, 2vw, 1.45rem); line-height: 1.45; }
+article { max-width: 45rem; margin: 2rem auto 0; }
+h2 { border-top: 1px solid var(--rule); margin: 2.25rem 0 .6rem; padding-top: 1rem; font-size: clamp(1.7rem, 3.6vw, 2.35rem); line-height: 1.15; }
+h3 { font-size: 1.16rem; margin: 1.5rem 0 .25rem; }
+p { margin: .6rem 0 1rem; }
+a { color: var(--accent); text-underline-offset: .18em; }
+a:focus-visible, .table-wrap:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+figure { margin: 2rem 0; }
+img { display: block; max-width: 100%; height: auto; margin-inline: auto; }
+figcaption { margin-top: .6rem; font-size: .91rem; color: var(--muted); line-height: 1.45; }
+.table-wrap { overflow-x: auto; margin: 1rem 0; }
+table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; font-size: .95rem; }
+td,th { padding: .5rem .65rem; text-align: left; border-bottom: 1px solid var(--rule); }
+th { background: #025a99; color: #fff; }
+blockquote { border-left: 3px solid var(--accent); margin: 1.3rem 0; padding-left: 1rem; }
+pre { overflow: auto; }
+@media print { :root { --paper: white; } main { width: 100%; padding: 0; } h1 { font-size: 32pt; } figure,tr { break-inside: avoid; } h2,h3 { break-after: avoid; } .table-wrap { overflow: visible; } }
+
+/* Design hygiene rules */
+@media (prefers-reduced-motion: no-preference) {
+  /* animation transitions only when user permits */
+}
+.model-card { overflow: hidden; display: flow-root; }
+.highlight { border-radius: 8px; }
+
+</style></head>
+<body><main><header><div class="masthead"><a href="https://comdevopsai.github.io/monthly-news/">Common DevOps Monthly</a>
+<span>January 2027</span></div><h1>January 2027 — Five Frontier Labs Ship in December</h1><p class="deck">Anthropic, OpenAI, Google, DeepSeek, and Qwen release major updates; CISA KEV adds 64 vulnerabilities.</p></header>
+<article><p>
+Common DevOps Monthly Newsletter · January 2, 2027</p>
+<p>
+Five labs shipped frontier updates in December. Anthropic released Opus 5.6 ($4/$20 per 1M tokens) and Sonnet 5.6 ($2/$10) on December 21, keeping 5.5 pricing while making Sonnet 5.6 the Free plan default. OpenAI shipped GPT-6.3 Astra on December 11 at $8/$40 per 1M tokens for professional engineering and coding. Google rolled out Gemini 4 Live and Live Translate on December 2 (0.39s audio latency), Gemini Helium on December 18 (top intelligence with 40% fewer output tokens), and Gemini Titanium on December 29 (frontier cybersecurity model finding 5x more verified vulnerabilities). DeepSeek V4.1 Flash 1214 launched December 14 at $0.15/$0.60 per 1M. Qwen4 35B-A3B arrived at $0.06/$0.36 per 1M.
+</p>
+<h2>
+Frontier AI Releases</h2>
+<figure><img src="assets/2027-01-news/cover-jan-2027-placeholder.webp" alt="Cover: five frontier labs and CISA KEV growth" width="1600" height="900"><figcaption>Five frontier labs shipped models in December; CISA exploited-vulnerability catalog reaches 1,874.</figcaption></figure><h2>
+Terminal-Bench-Science 0.1 — December Gains</h2>
+<div class="table-wrap" role="region" aria-label="Scrollable table" tabindex="0"><table>
+<thead>
+<tr>
+<th>
+Provider</th>
+<th>
+Model</th>
+<th>
+Score (AA)</th>
+<th>
+Score (Vals AI)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+OpenAI</td>
+<td>
+GPT-6.3 Astra</td>
+<td>
+82.9%</td>
+<td>
+81.4%
+</td>
+</tr>
+<tr>
+<td>
+OpenAI</td>
+<td>
+GPT-6.2 Astra</td>
+<td>
+—</td>
+<td>
+81.4%
+</td>
+</tr>
+<tr>
+<td>
+Anthropic</td>
+<td>
+Claude Opus 5.6</td>
+<td>
+80.0%</td>
+<td>
+71.4%
+</td>
+</tr>
+</tbody>
+</table>
+</div><p>
+Scores from Artificial Analysis (AA) and Vals AI leaderboards as of December 28–29, 2026.
+</p>
+<h2>
+Security</h2>
+<p>
+CISA's Known Exploited Vulnerabilities catalog added 64 entries in December 2026 (through December 29), reaching 1,874 total. Mitel led with 8 MiCollab vulnerabilities. One .NET Framework flaw (CVE-2026-142748) carried the known ransomware use flag. Notable additions: Microsoft Azure APIM, Exchange, and .NET; F5 BIG-IP and AI Guardrails; Cisco Secure Email Gateway and ASA; Apple iOS/iPadOS; ServiceNow AI Platform; Six Apart Movable Type; SonicWall SMA1000; and GLPI (CVE-2020-15175). Median exploited vulnerability was public for 210 days before KEV listing.
+</p>
+<h2>
+Prices</h2>
+<p>
+OpenAI Luna input: $0.20 per million. Alibaba Qwen3.8-Flash input: $0.15 per million. DeepSeek V4.1 Flash: $0.15/$0.60 per million input/output. Qwen4 35B-A3B: $0.06/$0.36 per million. Anthropic Opus 5.6: $4/$20; Sonnet 5.6: $2/$10. GPT-6.3 Astra: $8/$40. Gemini Helium: $1.50/$7.50. Premium tier holds: Anthropic Sonnet 5 and DeepSeek V4 Pro at 14x Flash with peak/off-peak billing.
+</p>
+<h2>
+Sources &amp; References</h2>
+<ul>
+<li>
+Anthropic Opus 5.6 and Sonnet 5.6: https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6</li>
+<li>
+OpenAI GPT-6.3 Astra: https://openai.com/index/introducing-gpt-6-3-astra/</li>
+<li>
+Google Gemini 4 Live and Helium: https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/</li>
+<li>
+DeepSeek V4.1 Flash 1214: https://aireleasetracker.com/compare/deepseek/deepseek-v4.1-flash-1214/qwen/qwen4-35b-a3b</li>
+<li>
+CISA KEV catalog December 2026: https://www.cisa.gov/known-exploited-vulnerabilities-catalog</li>
+<li>
+Terminal-Bench-Science leaderboard: https://benchlm.ai/benchmarks/terminal-bench-science</li>
+</ul>
+<hr />
+<p>
+<em>Published: January 2, 2027 · Common DevOps AI Research Team</em>
+</p>
+<p>
+<em>Tags: #AI #Cybersecurity #DevSecOps #LLM #TechNews</em></p>
+</article></main></body></html>
